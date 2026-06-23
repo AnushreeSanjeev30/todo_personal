@@ -1,0 +1,9 @@
+What's in each file:
+
+App.jsx — top bar with date nav + layout shell
+Timeline.jsx — the vertical time ruler from 7 AM to 10 PM with a live "now" red line that auto-scrolls into view
+TaskBlock.jsx — task cards with click-to-expand AI reasoning, priority dots, completion toggle, color-coded by task type
+Sidebar.jsx — user profile, stats, and the "Add tasks by voice" button
+FocusArc.jsx — the animated canvas arc showing your focus score with a pulsing dot (the signature element)
+VoiceModal.jsx — full mock voice flow: idle → recording → AI processing → parsed tasks shown
+mockSchedule.js — replace this with real API data when the backend is ready; same shape as what your FastAPI will return

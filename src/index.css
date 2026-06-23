@@ -1,0 +1,125 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  /* Backgrounds */
+  --bg-base: #0a0c10;
+  --bg-surface: #12151c;
+  --bg-raised: #1a1f2b;
+  --bg-hover: #242b3a;
+
+  /* Brand Colors */
+  --purple: #8b7dff;
+  --purple-dim: #3f3973;
+  --purple-glow: rgba(139,125,255,0.22);
+
+  --teal: #22c55e;
+  --teal-dim: #14532d;
+
+  --amber: #f59e0b;
+  --amber-dim: #78350f;
+
+  --coral: #ef4444;
+  --coral-dim: #7f1d1d;
+
+  /* Text */
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #64748b;
+
+  /* Borders */
+  --border: rgba(255,255,255,0.06);
+  --border-bright: rgba(255,255,255,0.12);
+
+  /* Fonts */
+  --mono: 'JetBrains Mono', monospace;
+  --sans: 'Inter', system-ui, sans-serif;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+}
+
+body {
+  font-family: var(--sans);
+
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(139,125,255,0.10),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at bottom left,
+      rgba(59,130,246,0.08),
+      transparent 40%
+    ),
+    #0a0c10;
+
+  color: var(--text-primary);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-bright); border-radius: 2px; }
+
+button { font-family: var(--sans); cursor: pointer; border: none; background: none; }
+
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+
+  backdrop-filter: blur(10px);
+
+  transition: all 0.25s ease;
+}
+
+.card:hover {
+  background: var(--bg-hover);
+  border-color: var(--border-bright);
+
+  transform: translateY(-2px);
+}
+
+.mobile-card {
+  background: linear-gradient(
+    135deg,
+    #6d5efc,
+    #8b7dff
+  );
+}
+
+.gateway-card {
+  background: linear-gradient(
+    135deg,
+    #0f766e,
+    #14b8a6
+  );
+}
+
+.ai-card {
+  background: linear-gradient(
+    135deg,
+    #7c2d12,
+    #ea580c
+  );
+}
+
+.personalization-card {
+  background: linear-gradient(
+    135deg,
+    #1e3a8a,
+    #3b82f6
+  );
+}
+
+.database-card {
+  background: linear-gradient(
+    135deg,
+    #374151,
+    #4b5563
+  );
+}
